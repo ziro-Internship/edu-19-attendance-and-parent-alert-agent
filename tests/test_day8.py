@@ -12,7 +12,7 @@ def test_system_prompt_contains_agent_role():
 def test_all_tools_are_registered():
     tool_names = [tool.name for tool in TOOLS]
 
-    assert len(tool_names) == 9
+    assert len(tool_names) == 10
     assert "fetch_attendance" in tool_names
     assert "check_payment" in tool_names
     assert "prepare_parent_message" in tool_names
