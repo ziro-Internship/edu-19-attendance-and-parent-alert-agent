@@ -1,0 +1,302 @@
+[
+  {
+    "attendance_id": "ATT001",
+    "student_id": "STU001",
+    "total_classes": 100,
+    "attended_classes": 49
+  },
+  {
+    "attendance_id": "ATT002",
+    "student_id": "STU002",
+    "total_classes": 68,
+    "attended_classes": 41
+  },
+  {
+    "attendance_id": "ATT003",
+    "student_id": "STU003",
+    "total_classes": 65,
+    "attended_classes": 41
+  },
+  {
+    "attendance_id": "ATT004",
+    "student_id": "STU004",
+    "total_classes": 94,
+    "attended_classes": 61
+  },
+  {
+    "attendance_id": "ATT005",
+    "student_id": "STU005",
+    "total_classes": 60,
+    "attended_classes": 59
+  },
+  {
+    "attendance_id": "ATT006",
+    "student_id": "STU006",
+    "total_classes": 69,
+    "attended_classes": 48
+  },
+  {
+    "attendance_id": "ATT007",
+    "student_id": "STU007",
+    "total_classes": 66,
+    "attended_classes": 57
+  },
+  {
+    "attendance_id": "ATT008",
+    "student_id": "STU008",
+    "total_classes": 89,
+    "attended_classes": 69
+  },
+  {
+    "attendance_id": "ATT009",
+    "student_id": "STU009",
+    "total_classes": 78,
+    "attended_classes": 75
+  },
+  {
+    "attendance_id": "ATT010",
+    "student_id": "STU010",
+    "total_classes": 74,
+    "attended_classes": 53
+  },
+  {
+    "attendance_id": "ATT011",
+    "student_id": "STU011",
+    "total_classes": 77,
+    "attended_classes": 64
+  },
+  {
+    "attendance_id": "ATT012",
+    "student_id": "STU012",
+    "total_classes": 73,
+    "attended_classes": 52
+  },
+  {
+    "attendance_id": "ATT013",
+    "student_id": "STU013",
+    "total_classes": 75,
+    "attended_classes": 45
+  },
+  {
+    "attendance_id": "ATT014",
+    "student_id": "STU014",
+    "total_classes": 95,
+    "attended_classes": 49
+  },
+  {
+    "attendance_id": "ATT015",
+    "student_id": "STU015",
+    "total_classes": 80,
+    "attended_classes": 60
+  },
+  {
+    "attendance_id": "ATT016",
+    "student_id": "STU016",
+    "total_classes": 80,
+    "attended_classes": 48
+  },
+  {
+    "attendance_id": "ATT017",
+    "student_id": "STU017",
+    "total_classes": 76,
+    "attended_classes": 43
+  },
+  {
+    "attendance_id": "ATT018",
+    "student_id": "STU018",
+    "total_classes": 97,
+    "attended_classes": 60
+  },
+  {
+    "attendance_id": "ATT019",
+    "student_id": "STU019",
+    "total_classes": 91,
+    "attended_classes": 40
+  },
+  {
+    "attendance_id": "ATT020",
+    "student_id": "STU020",
+    "total_classes": 70,
+    "attended_classes": 62
+  },
+  {
+    "attendance_id": "ATT021",
+    "student_id": "STU021",
+    "total_classes": 89,
+    "attended_classes": 68
+  },
+  {
+    "attendance_id": "ATT022",
+    "student_id": "STU022",
+    "total_classes": 94,
+    "attended_classes": 83
+  },
+  {
+    "attendance_id": "ATT023",
+    "student_id": "STU023",
+    "total_classes": 87,
+    "attended_classes": 45
+  },
+  {
+    "attendance_id": "ATT024",
+    "student_id": "STU024",
+    "total_classes": 71,
+    "attended_classes": 67
+  },
+  {
+    "attendance_id": "ATT025",
+    "student_id": "STU025",
+    "total_classes": 72,
+    "attended_classes": 44
+  },
+  {
+    "attendance_id": "ATT026",
+    "student_id": "STU026",
+    "total_classes": 60,
+    "attended_classes": 54
+  },
+  {
+    "attendance_id": "ATT027",
+    "student_id": "STU027",
+    "total_classes": 83,
+    "attended_classes": 54
+  },
+  {
+    "attendance_id": "ATT028",
+    "student_id": "STU028",
+    "total_classes": 65,
+    "attended_classes": 37
+  },
+  {
+    "attendance_id": "ATT029",
+    "student_id": "STU029",
+    "total_classes": 68,
+    "attended_classes": 65
+  },
+  {
+    "attendance_id": "ATT030",
+    "student_id": "STU030",
+    "total_classes": 87,
+    "attended_classes": 48
+  },
+  {
+    "attendance_id": "ATT031",
+    "student_id": "STU031",
+    "total_classes": 83,
+    "attended_classes": 63
+  },
+  {
+    "attendance_id": "ATT032",
+    "student_id": "STU032",
+    "total_classes": 64,
+    "attended_classes": 45
+  },
+  {
+    "attendance_id": "ATT033",
+    "student_id": "STU033",
+    "total_classes": 60,
+    "attended_classes": 37
+  },
+  {
+    "attendance_id": "ATT034",
+    "student_id": "STU034",
+    "total_classes": 81,
+    "attended_classes": 39
+  },
+  {
+    "attendance_id": "ATT035",
+    "student_id": "STU035",
+    "total_classes": 94,
+    "attended_classes": 43
+  },
+  {
+    "attendance_id": "ATT036",
+    "student_id": "STU036",
+    "total_classes": 72,
+    "attended_classes": 41
+  },
+  {
+    "attendance_id": "ATT037",
+    "student_id": "STU037",
+    "total_classes": 86,
+    "attended_classes": 64
+  },
+  {
+    "attendance_id": "ATT038",
+    "student_id": "STU038",
+    "total_classes": 81,
+    "attended_classes": 41
+  },
+  {
+    "attendance_id": "ATT039",
+    "student_id": "STU039",
+    "total_classes": 88,
+    "attended_classes": 43
+  },
+  {
+    "attendance_id": "ATT040",
+    "student_id": "STU040",
+    "total_classes": 75,
+    "attended_classes": 39
+  },
+  {
+    "attendance_id": "ATT041",
+    "student_id": "STU041",
+    "total_classes": 94,
+    "attended_classes": 88
+  },
+  {
+    "attendance_id": "ATT042",
+    "student_id": "STU042",
+    "total_classes": 86,
+    "attended_classes": 66
+  },
+  {
+    "attendance_id": "ATT043",
+    "student_id": "STU043",
+    "total_classes": 70,
+    "attended_classes": 59
+  },
+  {
+    "attendance_id": "ATT044",
+    "student_id": "STU044",
+    "total_classes": 78,
+    "attended_classes": 62
+  },
+  {
+    "attendance_id": "ATT045",
+    "student_id": "STU045",
+    "total_classes": 73,
+    "attended_classes": 38
+  },
+  {
+    "attendance_id": "ATT046",
+    "student_id": "STU046",
+    "total_classes": 97,
+    "attended_classes": 65
+  },
+  {
+    "attendance_id": "ATT047",
+    "student_id": "STU047",
+    "total_classes": 71,
+    "attended_classes": 39
+  },
+  {
+    "attendance_id": "ATT048",
+    "student_id": "STU048",
+    "total_classes": 96,
+    "attended_classes": 50
+  },
+  {
+    "attendance_id": "ATT049",
+    "student_id": "STU049",
+    "total_classes": 97,
+    "attended_classes": 71
+  },
+  {
+    "attendance_id": "ATT050",
+    "student_id": "STU050",
+    "total_classes": 80,
+    "attended_classes": 50
+  }
+]

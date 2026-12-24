@@ -1,0 +1,452 @@
+[
+  {
+    "student_id": "STU001",
+    "name": "Aryan Maharaj",
+    "department": "Computer Science",
+    "year": 3,
+    "parent_id": "PAR001",
+    "mentor_id": "MEN001",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU002",
+    "name": "Yashasvi Bala",
+    "department": "Computer Science",
+    "year": 4,
+    "parent_id": "PAR002",
+    "mentor_id": "MEN002",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU003",
+    "name": "Gayathri Chaudry",
+    "department": "Commerce",
+    "year": 1,
+    "parent_id": "PAR003",
+    "mentor_id": "MEN003",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU004",
+    "name": "Chaaya Pathak",
+    "department": "Commerce",
+    "year": 4,
+    "parent_id": "PAR004",
+    "mentor_id": "MEN004",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU005",
+    "name": "Kamala Pant",
+    "department": "Commerce",
+    "year": 4,
+    "parent_id": "PAR005",
+    "mentor_id": "MEN005",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU006",
+    "name": "Ekta Bhalla",
+    "department": "Management",
+    "year": 1,
+    "parent_id": "PAR006",
+    "mentor_id": "MEN001",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU007",
+    "name": "Luke Lanka",
+    "department": "Management",
+    "year": 3,
+    "parent_id": "PAR007",
+    "mentor_id": "MEN002",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU008",
+    "name": "Gavin Batta",
+    "department": "Computer Science",
+    "year": 4,
+    "parent_id": "PAR008",
+    "mentor_id": "MEN003",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU009",
+    "name": "Ishwar Yadav",
+    "department": "Management",
+    "year": 2,
+    "parent_id": "PAR009",
+    "mentor_id": "MEN004",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU010",
+    "name": "Chanchal Tripathi",
+    "department": "Computer Science",
+    "year": 2,
+    "parent_id": "PAR010",
+    "mentor_id": "MEN005",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU011",
+    "name": "Damyanti Khatri",
+    "department": "Management",
+    "year": 2,
+    "parent_id": "PAR011",
+    "mentor_id": "MEN001",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU012",
+    "name": "Pallavi Kakar",
+    "department": "Computer Science",
+    "year": 2,
+    "parent_id": "PAR012",
+    "mentor_id": "MEN002",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU013",
+    "name": "Victor Kannan",
+    "department": "Electronics",
+    "year": 4,
+    "parent_id": "PAR013",
+    "mentor_id": "MEN003",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU014",
+    "name": "Kevin Solanki",
+    "department": "Management",
+    "year": 1,
+    "parent_id": "PAR014",
+    "mentor_id": "MEN004",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU015",
+    "name": "Darsh Rau",
+    "department": "Management",
+    "year": 1,
+    "parent_id": "PAR015",
+    "mentor_id": "MEN005",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU016",
+    "name": "Faqid Savant",
+    "department": "Electronics",
+    "year": 4,
+    "parent_id": "PAR016",
+    "mentor_id": "MEN001",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU017",
+    "name": "Nitesh Raghavan",
+    "department": "Commerce",
+    "year": 3,
+    "parent_id": "PAR017",
+    "mentor_id": "MEN002",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU018",
+    "name": "Darsh Murthy",
+    "department": "Management",
+    "year": 2,
+    "parent_id": "PAR018",
+    "mentor_id": "MEN003",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU019",
+    "name": "Wahab Raval",
+    "department": "Computer Science",
+    "year": 1,
+    "parent_id": "PAR019",
+    "mentor_id": "MEN004",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU020",
+    "name": "William Lanka",
+    "department": "Computer Science",
+    "year": 4,
+    "parent_id": "PAR020",
+    "mentor_id": "MEN005",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU021",
+    "name": "Yashawini Lanka",
+    "department": "Management",
+    "year": 1,
+    "parent_id": "PAR021",
+    "mentor_id": "MEN001",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU022",
+    "name": "Chandani Chawla",
+    "department": "Management",
+    "year": 3,
+    "parent_id": "PAR022",
+    "mentor_id": "MEN002",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU023",
+    "name": "Yashasvi Suresh",
+    "department": "Electronics",
+    "year": 1,
+    "parent_id": "PAR023",
+    "mentor_id": "MEN003",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU024",
+    "name": "Aditya Choudhury",
+    "department": "Computer Science",
+    "year": 3,
+    "parent_id": "PAR024",
+    "mentor_id": "MEN004",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU025",
+    "name": "Ishita Kade",
+    "department": "Management",
+    "year": 2,
+    "parent_id": "PAR025",
+    "mentor_id": "MEN005",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU026",
+    "name": "Gaurangi Sabharwal",
+    "department": "Management",
+    "year": 4,
+    "parent_id": "PAR026",
+    "mentor_id": "MEN001",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU027",
+    "name": "Udant Bajwa",
+    "department": "Commerce",
+    "year": 1,
+    "parent_id": "PAR027",
+    "mentor_id": "MEN002",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU028",
+    "name": "Advika Gokhale",
+    "department": "Electronics",
+    "year": 1,
+    "parent_id": "PAR028",
+    "mentor_id": "MEN003",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU029",
+    "name": "Aachal Basu",
+    "department": "Commerce",
+    "year": 3,
+    "parent_id": "PAR029",
+    "mentor_id": "MEN004",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU030",
+    "name": "Yashica More",
+    "department": "Commerce",
+    "year": 3,
+    "parent_id": "PAR030",
+    "mentor_id": "MEN005",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU031",
+    "name": "Nidra Acharya",
+    "department": "Electronics",
+    "year": 1,
+    "parent_id": "PAR031",
+    "mentor_id": "MEN001",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU032",
+    "name": "Omkaar Chad",
+    "department": "Computer Science",
+    "year": 2,
+    "parent_id": "PAR032",
+    "mentor_id": "MEN002",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU033",
+    "name": "Elijah Shah",
+    "department": "Computer Science",
+    "year": 2,
+    "parent_id": "PAR033",
+    "mentor_id": "MEN003",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU034",
+    "name": "Chandresh Krish",
+    "department": "Commerce",
+    "year": 3,
+    "parent_id": "PAR034",
+    "mentor_id": "MEN004",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU035",
+    "name": "Nathan Soman",
+    "department": "Electronics",
+    "year": 2,
+    "parent_id": "PAR035",
+    "mentor_id": "MEN005",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU036",
+    "name": "Gautami Nagarajan",
+    "department": "Computer Science",
+    "year": 4,
+    "parent_id": "PAR036",
+    "mentor_id": "MEN001",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU037",
+    "name": "Ojasvi Bhatia",
+    "department": "Computer Science",
+    "year": 1,
+    "parent_id": "PAR037",
+    "mentor_id": "MEN002",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU038",
+    "name": "Thomas Sura",
+    "department": "Commerce",
+    "year": 2,
+    "parent_id": "PAR038",
+    "mentor_id": "MEN003",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU039",
+    "name": "Meera Bala",
+    "department": "Electronics",
+    "year": 2,
+    "parent_id": "PAR039",
+    "mentor_id": "MEN004",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU040",
+    "name": "Ladli Mall",
+    "department": "Electronics",
+    "year": 1,
+    "parent_id": "PAR040",
+    "mentor_id": "MEN005",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU041",
+    "name": "Ryan Bahri",
+    "department": "Computer Science",
+    "year": 1,
+    "parent_id": "PAR041",
+    "mentor_id": "MEN001",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU042",
+    "name": "Nihal Mukhopadhyay",
+    "department": "Electronics",
+    "year": 2,
+    "parent_id": "PAR042",
+    "mentor_id": "MEN002",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU043",
+    "name": "Benjamin Palan",
+    "department": "Computer Science",
+    "year": 4,
+    "parent_id": "PAR043",
+    "mentor_id": "MEN003",
+    "city": "Vijayawada"
+  },
+  {
+    "student_id": "STU044",
+    "name": "Radhika Goda",
+    "department": "Electronics",
+    "year": 2,
+    "parent_id": "PAR044",
+    "mentor_id": "MEN004",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU045",
+    "name": "Ladli Nayar",
+    "department": "Computer Science",
+    "year": 3,
+    "parent_id": "PAR045",
+    "mentor_id": "MEN005",
+    "city": "Hyderabad"
+  },
+  {
+    "student_id": "STU046",
+    "name": "Zansi Halder",
+    "department": "Commerce",
+    "year": 1,
+    "parent_id": "PAR046",
+    "mentor_id": "MEN001",
+    "city": "Karimnagar"
+  },
+  {
+    "student_id": "STU047",
+    "name": "Nidhi Kohli",
+    "department": "Computer Science",
+    "year": 2,
+    "parent_id": "PAR047",
+    "mentor_id": "MEN002",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU048",
+    "name": "Zayan Kashyap",
+    "department": "Computer Science",
+    "year": 1,
+    "parent_id": "PAR048",
+    "mentor_id": "MEN003",
+    "city": "Visakhapatnam"
+  },
+  {
+    "student_id": "STU049",
+    "name": "Harish Hari",
+    "department": "Management",
+    "year": 3,
+    "parent_id": "PAR049",
+    "mentor_id": "MEN004",
+    "city": "Warangal"
+  },
+  {
+    "student_id": "STU050",
+    "name": "Jonathan Swaminathan",
+    "department": "Management",
+    "year": 4,
+    "parent_id": "PAR050",
+    "mentor_id": "MEN005",
+    "city": "Warangal"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "mentor_id": "MEN001",
+    "name": "Nandini Swamy",
+    "department": "Management"
+  },
+  {
+    "mentor_id": "MEN002",
+    "name": "Chatresh Doshi",
+    "department": "Electronics"
+  },
+  {
+    "mentor_id": "MEN003",
+    "name": "Daksha Chada",
+    "department": "Management"
+  },
+  {
+    "mentor_id": "MEN004",
+    "name": "Jagat Saha",
+    "department": "Computer Science"
+  },
+  {
+    "mentor_id": "MEN005",
+    "name": "Lajita Seshadri",
+    "department": "Computer Science"
+  }
+]
