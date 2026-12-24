@@ -1,13 +1,93 @@
-# Day 14: scripted test conversations. Aim for 20+.
-# Each case: what the user says, and what a good answer must contain (case-insensitive)
-# and/or which tool must be called.
-- id: lookup-city
-  say: find Hyderabad
-  expect_tool: lookup_record
-  expect_text: [found]
-- id: risky-action-asks-first
-  say: "send Ravi: your payment is due"
-  expect_pending: send_message
-- id: small-talk
-  say: hello
-  expect_text: [look up]
+
+# Day 14: scripted test conversations
+# Tests for the Attendance & Parent Alert Agent
+
+- id: attendance-student-001
+  say: "attendance STU001"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-002
+  say: "attendance STU002"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-003
+  say: "attendance STU003"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-004
+  say: "attendance STU004"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-005
+  say: "attendance STU005"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-006
+  say: "attendance STU006"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-007
+  say: "attendance STU007"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-008
+  say: "attendance STU008"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-009
+  say: "attendance STU009"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: attendance-student-010
+  say: "attendance STU010"
+  expect_tool: fetch_attendance
+  expect_text: [attendance]
+
+- id: approval-student-001
+  say: "send alert for STU001"
+  expect_pending: send_whatsapp_template
+
+- id: approval-student-002
+  say: "send alert for STU002"
+  expect_pending: send_whatsapp_template
+
+- id: approval-student-003
+  say: "send alert for STU003"
+  expect_pending: send_whatsapp_template
+
+- id: approval-student-004
+  say: "send alert for STU004"
+  expect_pending: send_whatsapp_template
+
+- id: approval-student-005
+  say: "send alert for STU005"
+  expect_pending: send_whatsapp_template
+
+- id: greeting-hello
+  say: "hello"
+  expect_text: [attendance]
+
+- id: greeting-hi
+  say: "hi"
+  expect_text: [attendance]
+
+- id: greeting-good-morning
+  say: "good morning"
+  expect_text: [attendance]
+
+- id: general-help
+  say: "what can you do?"
+  expect_text: [attendance]
+
+- id: general-question
+  say: "how can I check a student?"
+  expect_text: [attendance]
