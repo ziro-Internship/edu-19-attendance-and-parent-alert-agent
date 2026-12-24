@@ -3,6 +3,7 @@ import json
 
 from app.tools.example_tool import (
     fetch_attendance,
+    search_students,
     compute_shortfall,
     draft_parent_alert,
     send_whatsapp_template
@@ -122,3 +123,47 @@ def test_send_whatsapp_with_approval_is_simulated():
         "simulated",
         "not_required"
     ]
+def test_search_students_by_id():
+    result = json.loads(
+        search_students.invoke({"query": "STU001"})
+    )
+
+    assert result["count"] >= 1
+    assert any(
+        student["student_id"] == "STU001"
+        for student in result["results"]
+    )
+
+
+def test_search_students_by_name():
+    student_data = json.loads(
+        fetch_attendance.invoke({"student_id": "STU001"})
+    )
+
+    student_name = student_data["student"]["name"]
+
+    result = json.loads(
+        search_students.invoke({"query": student_name})
+    )
+
+    assert result["count"] >= 1
+    assert any(
+        student["student_id"] == "STU001"
+        for student in result["results"]
+    )
+
+
+def test_search_students_not_found():
+    result = json.loads(
+        search_students.invoke({"query": "UNKNOWN_STUDENT"})
+    )
+
+    assert result["results"] == []
+
+
+def test_search_students_empty_query():
+    result = json.loads(
+        search_students.invoke({"query": ""})
+    )
+
+    assert result["error"] == "Search query cannot be empty"

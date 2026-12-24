@@ -4,12 +4,14 @@
 import json
 from pathlib import Path
 from math import ceil
+
 from langchain_core.tools import tool
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 
 def _load(filename):
+    """Load records from a JSON file."""
     path = DATA_DIR / filename
 
     if not path.exists():
@@ -20,9 +22,12 @@ def _load(filename):
 
 
 def _find(records, key, value):
+    """Find one record using a matching field."""
     return next(
-        (record for record in records
-         if str(record.get(key)) == str(value)),
+        (
+            record for record in records
+            if str(record.get(key, "")).lower() == str(value).lower()
+        ),
         None
     )
 
@@ -58,14 +63,52 @@ def fetch_attendance(student_id: str) -> str:
 
 
 @tool
+def search_students(query: str) -> str:
+    """Search students by student name or student ID."""
+
+    students = _load("students.json")
+    search_term = query.strip().lower()
+
+    if not search_term:
+        return json.dumps({
+            "error": "Search query cannot be empty"
+        })
+
+    results = [
+        {
+            "student_id": student.get("student_id"),
+            "name": student.get("name")
+        }
+        for student in students
+        if search_term in str(student.get("name", "")).lower()
+        or search_term in str(student.get("student_id", "")).lower()
+    ]
+
+    if not results:
+        return json.dumps({
+            "message": "No matching students found",
+            "results": []
+        })
+
+    return json.dumps({
+        "count": len(results),
+        "results": results
+    }, ensure_ascii=False)
+
+
+@tool
 def compute_shortfall(total_classes: int, attended_classes: int) -> str:
     """Calculate attendance percentage and extra classes needed for 75%."""
 
     if total_classes <= 0:
-        return json.dumps({"error": "Total classes must be greater than zero"})
+        return json.dumps({
+            "error": "Total classes must be greater than zero"
+        })
 
     if attended_classes < 0 or attended_classes > total_classes:
-        return json.dumps({"error": "Invalid attended classes value"})
+        return json.dumps({
+            "error": "Invalid attended classes value"
+        })
 
     percentage = (attended_classes / total_classes) * 100
 
@@ -144,10 +187,7 @@ def draft_parent_alert(student_id: str) -> str:
 
 
 @tool
-def send_whatsapp_template(
-    student_id: str,
-    approved: bool
-) -> str:
+def send_whatsapp_template(student_id: str, approved: bool) -> str:
     """Simulate WhatsApp delivery only after explicit human approval."""
 
     if not approved:
