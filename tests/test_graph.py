@@ -52,3 +52,62 @@ def test_plain_question_gets_an_answer():
     )
 
     assert out["messages"][-1].content
+
+def test_payment_waits_for_human_approval():
+    graph = build_graph(OfflineLLM())
+
+    out = run(
+        graph,
+        "payment-test-1",
+        "pay fee for STU001 2000"
+    )
+
+    assert out["pending_action"]["name"] == "process_payment"
+    assert out["pending_action"]["args"]["amount"] == 2000.0
+
+    config = {
+        "configurable": {
+            "thread_id": "payment-test-1"
+        }
+    }
+
+    graph.update_state(
+        config,
+        {"approved": True},
+        as_node="agent"
+    )
+
+    out = graph.invoke(None, config)
+
+    assert not out.get("pending_action")
+    assert "No real money was transferred" in out["messages"][-1].content
+
+def test_payment_rejected_without_execution():
+    graph = build_graph(OfflineLLM())
+
+    out = run(
+        graph,
+        "payment-reject-1",
+        "pay fee for STU001 2000"
+    )
+
+    assert out["pending_action"]["name"] == "process_payment"
+
+    config = {
+        "configurable": {
+            "thread_id": "payment-reject-1"
+        }
+    }
+
+    graph.update_state(
+        config,
+        {"pending_action": None},
+        as_node="approval"
+    )
+
+    out = graph.invoke(None, config)
+
+    assert not out.get("pending_action")
+    assert "No real money was transferred" not in out["messages"][-1].content
+
+

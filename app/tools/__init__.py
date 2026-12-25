@@ -14,6 +14,7 @@ from app.tools.day7_tools import (
     check_payment,
     create_parent_meeting,
     get_student_document,
+    process_payment,
 )
 
 from app.tools.rag_tools import search_attendance_policy
@@ -30,6 +31,10 @@ TOOLS = [
     create_parent_meeting,
     get_student_document,
     search_attendance_policy,
+    process_payment,
 ]
 
-NEEDS_APPROVAL = {"send_whatsapp_template"}
+NEEDS_APPROVAL = {
+    "send_whatsapp_template",
+    "process_payment",
+}
