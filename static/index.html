@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance & Parent Alert Agent</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px #0001;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            text-align: center;
+        }
+
+        #chat {
+            height: 380px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .message {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            white-space: pre-wrap;
+        }
+
+        .user {
+            background: #dbeafe;
+            text-align: right;
+        }
+
+        .bot {
+            background: #dcfce7;
+        }
+
+        input {
+            width: 75%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 12px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 4px;
+        }
+
+        .send {
+            background: #2563eb;
+            color: white;
+        }
+
+        .approve {
+            background: #16a34a;
+            color: white;
+        }
+
+        .reject {
+            background: #dc2626;
+            color: white;
+        }
+
+        #approval {
+            display: none;
+            background: #fff7ed;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h2>Attendance & Parent Alert Agent</h2>
+    <p>Ask the agent about student attendance and parent alerts.</p>
+
+    <div id="chat">
+        <div class="message bot">
+            Hello! I am your Attendance & Parent Alert Agent.
+            Try: attendance STU001
+        </div>
+    </div>
+
+    <input id="message" type="text"
+           placeholder="Enter your message...">
+
+    <button class="send" onclick="sendMessage()">Send</button>
+
+    <div id="approval">
+        <h3>Human Approval Required</h3>
+        <p id="pendingDetails"></p>
+        <button class="approve" onclick="handleApproval(true)">
+            Approve
+        </button>
+        <button class="reject" onclick="handleApproval(false)">
+            Reject
+        </button>
+    </div>
+
+</div>
+
+<script>
+    const threadId = "web-chat-" + crypto.randomUUID();
+
+    const chat = document.getElementById("chat");
+    const messageInput = document.getElementById("message");
+    const approvalBox = document.getElementById("approval");
+
+    function addMessage(text, type) {
+        const div = document.createElement("div");
+        div.className = "message " + type;
+        div.textContent = text;
+        chat.appendChild(div);
+        chat.scrollTop = chat.scrollHeight;
+    }
+
+    async function sendMessage() {
+        const message = messageInput.value.trim();
+
+        if (!message) return;
+
+        addMessage(message, "user");
+        messageInput.value = "";
+
+        try {
+            const response = await fetch("/chat", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    thread_id: threadId,
+                    message: message
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.detail || "Request failed");
+            }
+
+            addMessage(
+    data.reply || "Your request is waiting for human approval. Please review the details below.",
+    "bot"
+);
+            showApproval(data.pending_action);
+
+        } catch (error) {
+            addMessage("Error: " + error.message, "bot");
+        }
+    }
+
+    function showApproval(action) {
+        if (action) {
+            document.getElementById("pendingDetails").textContent =
+                "Tool: " + action.name +
+                "\nArguments: " + JSON.stringify(action.args, null, 2);
+
+            approvalBox.style.display = "block";
+        } else {
+            approvalBox.style.display = "none";
+        }
+    }
+
+    async function handleApproval(approved) {
+        try {
+            const response = await fetch("/approve", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    thread_id: threadId,
+                    approve: approved
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.detail || "Approval request failed");
+            }
+
+            addMessage(data.reply, "bot");
+            showApproval(data.pending_action);
+
+        } catch (error) {
+            addMessage("Error: " + error.message, "bot");
+        }
+    }
+
+    messageInput.addEventListener("keydown", function(event) {
+        if (event.key === "Enter") {
+            sendMessage();
+        }
+    });
+</script>
+
+</body>
+</html>

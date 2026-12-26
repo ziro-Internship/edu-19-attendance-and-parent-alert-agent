@@ -1,14 +1,30 @@
 """HTTP API for your agent (Day 12). Run: uvicorn app.api:app --reload"""
+
+from pathlib import Path
+
 from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from langchain_core.messages import HumanMessage
 from pydantic import BaseModel, Field
 
 from app.graph import build_graph
 
 load_dotenv()
-app = FastAPI(title="Agent API")
+app = FastAPI(title="Attendance & Parent Alert Agent")
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+STATIC_DIR = BASE_DIR / "static"
+
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+
 graph = build_graph()
+
+
+@app.get("/")
+def home():
+    return FileResponse(STATIC_DIR / "index.html")
 
 
 class ChatIn(BaseModel):
